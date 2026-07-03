@@ -1,9 +1,39 @@
-.github-link {
-    font-size: 30px;
-}
 body {
-    background-color:rgb(153 153 204);
+    background-image: url("images/image1.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-family: Arial, sans-serif;
 }
+
+h1, h2 {
+    text-shadow: 2px 2px 8px black;
+}
+
 p {
     font-size: 24px;
+    line-height: 1.6;
+}
+
+.github-link {
+    font-size: 30px;
+    color: #66ccff;
+}
+
+.card{
+
+    width:450px;
+
+    background-color:rgba(54, 69, 79, 0.8);
+
+    padding:20px;
+
+    border-radius:15px;
+}
+.card h2 {
+    font-size: 34px;
+    color:rgb(224, 255, 255);
+    text-align: center;
 }
